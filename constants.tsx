@@ -5,10 +5,10 @@ import { NavItem, StudyItem, PerformanceData, UserAccount, CMSContent } from './
 
 export const UI_SYSTEM = {
   SPACING: {
-    PAGE: 'p-8',
-    GRID_GAP: 'gap-8',
-    SECTION: 'space-y-8',
-    CARD_PAD: 'p-6',
+    PAGE: 'p-4 md:p-8',
+    GRID_GAP: 'gap-4 md:gap-8',
+    SECTION: 'space-y-6 md:space-y-8',
+    CARD_PAD: 'p-5 md:p-6',
     ITEM_GAP: 'gap-4',
   },
   COLORS: {
@@ -19,9 +19,10 @@ export const UI_SYSTEM = {
     TEXT_PRIMARY: '#0F172A',
     TEXT_MUTED: '#64748B',
   },
-  RADIUS: 'rounded-2xl',
+  RADIUS: 'rounded-2xl md:rounded-3xl',
   SHADOW: 'shadow-sm',
-  HOVER: 'hover:shadow-md hover:-translate-y-0.5 transition-all duration-150',
+  // Enhanced hover for a more premium feel: slight lift + soft shadow increase
+  HOVER: 'hover:shadow-lg hover:-translate-y-1 transition-all duration-300 ease-out',
 };
 
 export const NAV_ITEMS: NavItem[] = [
